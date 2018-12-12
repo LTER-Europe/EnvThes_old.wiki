@@ -3,6 +3,8 @@
 Here you get some basic information for contributing to the enhancement of EnvThes, the controlled vocabulary for the LTER-Europe community.
  
 For any type of requirement please create a new **_issue_**, by clicking the second tab on the top of the page.
+
+
 ![](https://github.com/LTER-Europe/EnvThes/blob/master/pictures/GitHubMenuIssues.jpg)
 
 The **_title_** of the issue indicates the name (or preferred label) of the term you are addressing or that you want to be added. 
