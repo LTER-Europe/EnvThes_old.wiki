@@ -7,7 +7,7 @@ There are three main roles in EnvThes.
 
 A scientist looks up a term in EnvThes (http://vocabs.ceh.ac.uk/evn/tbl/envthes.evn). The user can contribute to enhance EnvThes and can request modifications on EnvThes. This can be done by creating a new issue.
 
-The facilitator labels the issues of the users with specific tags (add term, modify definition, remove duplicate, modify term) and organises them within the different columns of the project "EnvThes enhancement" within one week after the publication of the issue(s).
+The facilitator labels the issues of the users with specific tags (add term, modify definition, remove duplicate, modify term) and organises them within the different columns of the project "EnvThes enhancement" within one week after the publication of the issue(s). The columns indicate the parent doncepts.
 
 The EditorTeam members add the label agree/disagree with the specific initials of his/her name within a time frame of two weeks after their assignments in the projects. If an issue gets three agree labels it is considered to be approved. If there is a standoff, the issue has to be further discussed and decided during a virtual meeting. 
 
