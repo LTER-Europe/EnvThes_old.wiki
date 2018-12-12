@@ -12,3 +12,5 @@ The facilitator labels the issues of the users with specific tags (add term, mod
 The EditorTeam members add the label agree/disagree with the specific initials of his/her name within a time frame of two weeks after their assignments in the projects. If an issue gets three agree labels it is considered to be approved. If there is a standoff, the issue has to be further discussed and decided during a virtual meeting. 
 
 The facilitator organises the virtual meeting. After the decision phase the facilitator modifies EnvThes in TopBraid and publishes the updated vocabulary. The issue will then be closed. 
+
+The whole process should not last longer than one month in total.
