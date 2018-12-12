@@ -4,12 +4,12 @@ For any type of requirement please create a new issue, by clicking the second ta
 
 ![](https://github.com/LTER-Europe/EnvThes/blob/master/pictures/GitHubMenuIssues.jpg)
 
-The title of the issue indicates the name (or preferred label) of the term you are addressing or that you want to be added.
+The **title **of the issue indicates the name (or preferred label) of the term you are addressing or that you want to be added.
 
-In the comment of the issue please indicate what do you want to do with this term, which term should be the parent term, how it should be modified or if you have a proper definition, please add this here.
+In the **comment **of the issue please indicate what do you want to do with this term, which term should be the parent term, how it should be modified or if you have a proper definition, please add this here.
 
 e.g.
 
-title: NEWTERM
+_**title**_: NEWTERM
 
-comment: add new term, parent:PARENTTERM, definition: DEFINITION
+_**comment**_: add new term, parent:PARENTTERM, definition: DEFINITION
