@@ -2,7 +2,7 @@ Here you get some basic information for contributing to the enhancement of EnvTh
 
 For any type of requirement please create a new issue, by clicking the second tab on the top of the page.
 
-
+https://github.com/LTER-Europe/EnvThes/blob/master/pictures/GitHubMenuIssues.jpg
 
 The title of the issue indicates the name (or preferred label) of the term you are addressing or that you want to be added.
 
