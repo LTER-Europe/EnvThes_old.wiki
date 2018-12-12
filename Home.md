@@ -1,6 +1,6 @@
 # **Welcome to the EnvThes wiki!**
 
-Here you get some basic information for contributing to the enhancement of EnvThes, the controlled vocabulary for eLTER.
+Here you get some basic information for contributing to the enhancement of EnvThes, the controlled vocabulary for the LTER-Europe community.
  
 For any type of requirement please create a new **issue**, by clicking the second tab on the top of the page. 
 
