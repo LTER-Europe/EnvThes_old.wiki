@@ -4,6 +4,8 @@ For any type of requirement please create a new **issue**, by clicking the secon
 
 ![](https://github.com/LTER-Europe/EnvThes/blob/master/pictures/GitHubMenuIssues.jpg)
 
+To be able to create an issue you need first to get a gitHub account.
+
 The **title** of the issue indicates the name (or preferred label) of the term you are addressing or that you want to be added.
 
 In the **comment** of the issue please indicate what do you want to do with this term, which term should be the parent term, how it should be modified or if you have a proper definition, please add this here.
