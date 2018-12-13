@@ -2,7 +2,7 @@ Here you get some basic information for contributing to the enhancement of EnvTh
 
 For any type of requirement please create a new **issue**, by clicking the second tab on the top of the page.
 
-![](https://github.com/LTER-Europe/EnvThes/blob/master/pictures/GitHubMenuIssues.jpg)
+![](https://github.com/LTER-Europe/EnvThes/blob/master/Pictures/GitHubMenuIssues.jpg)
 
 To be able to create an issue you need first to create a gitHub account.
 
