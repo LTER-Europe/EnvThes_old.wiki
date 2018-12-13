@@ -4,6 +4,7 @@ There are three main roles in EnvThes.
 * EnvThes user: request modifications and new terms 
 
 **_Workflow:_**
+
 EnvThes is a SKOS vocabulary hosted by CEH, UK. The content related coordination is lead by EAA (Umweltbundesamt, Austria). The Editor team develops and modifies the vocabulary with help of the facilitator using TopBraid, as SKOS specific software.
 
 A user of EnvThes looks up a term in EnvThes (http://vocabs.ceh.ac.uk/evn/tbl/envthes.evn). The user can contribute to enhance EnvThes and can request modifications on EnvThes. This can be done by creating a new issue in gitHub.To be able to post an issue, one has to get first a gitHub account.
